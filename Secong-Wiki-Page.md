@@ -1,0 +1,1 @@
+You can have multiple pages in you wiki
